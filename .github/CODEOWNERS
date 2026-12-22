@@ -1,0 +1,43 @@
+# Who reviews changes to the sensitive parts of Rebook.
+#
+# GitHub asks the owners below to review any pull request that touches these
+# paths. The last matching line wins.
+#
+# For now the product owner covers everything. When the Cybersecurity lead is
+# named, create a `Rebookdev/security` team with write access and add it next
+# to each security line, then turn on "Require review from Code Owners" in the
+# "Protect main" ruleset.
+
+# Accounts, sign-in and sessions
+/api/domains/accounts/      @Kananelodev
+/api/routes/auth.mjs        @Kananelodev
+/api/http.mjs               @Kananelodev
+
+# Identity documents and trust
+/api/domains/trust/         @Kananelodev
+/api/routes/trust.mjs       @Kananelodev
+
+# Money
+/api/domains/payments/      @Kananelodev
+
+# Private files
+/api/domains/vault/         @Kananelodev
+/api/adapters/storage.ts    @Kananelodev
+
+# SMS codes and AI providers
+/api/adapters/messaging.ts  @Kananelodev
+/api/adapters/ai/           @Kananelodev
+
+# Database schema
+/db/migrations/             @Kananelodev
+
+# Configuration, deployment and headers
+/api/config.mjs             @Kananelodev
+/.env.example               @Kananelodev
+/render.yaml                @Kananelodev
+/vercel.json                @Kananelodev
+/Dockerfile                 @Kananelodev
+
+# CI and repository rules
+/.github/                   @Kananelodev
+/SECURITY.md                @Kananelodev
